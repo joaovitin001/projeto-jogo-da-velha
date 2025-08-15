@@ -1,3 +1,11 @@
+/* Destaca a linha, coluna ou diagonal vencedora */
+.destaque {
+    background: linear-gradient(90deg, #ffeb3b 0%, #ff9800 100%);
+    color: #222 !important;
+    box-shadow: 0 0 24px #ff9800, 0 0 8px #ffeb3b;
+    font-weight: bold;
+    border-color: #ff9800;
+}
 /* Fundo animado de galáxia */
 body {
     font-family: 'Orbitron', Arial, Helvetica, sans-serif;
@@ -17,7 +25,7 @@ body::before {
     animation: moveStars 60s linear infinite;
 }
 
-@keyframes moveStars {
+@keyframes moveStars {      /* Animação de fundo  que faz as estrelas se moverem */
     0% { background-position: 0 0; }
     100% { background-position: 1000px 1000px; }
 }
@@ -34,13 +42,13 @@ body::before {
     opacity: 0.85;
 }
 
-@keyframes flyShip {
+@keyframes flyShip {             /* Animação de fundo  que faz a nave se movimentar */
     0% { left: -200px; top: 30vh; transform: scale(1) rotate(-10deg); }
     50% { left: 100vw; top: 40vh; transform: scale(1.1) rotate(10deg); }
     100% { left: -200px; top: 30vh; transform: scale(1) rotate(-10deg); }
 }
 
-div {
+div {   /* esse codigo estiliza os elementos div */
     margin: 30px 0 15px 0;
     font-size: 1.5em;
     font-weight: bold;
@@ -59,14 +67,14 @@ table {
     position: relative;
 }
 
-td {
+td {            /*Cor do X e O */
     width: 70px;
     height: 70px;
     border: 2px solid #6cf;
     text-align: center;
     font-size: 2.5em;
     background: rgba(20,20,40,0.95);
-    color: #fff;
+    color: black;
     cursor: pointer;
     transition: background 0.2s, box-shadow 0.2s;
     box-shadow: 0 0 8px #6cf inset;
@@ -102,9 +110,9 @@ td:not(:empty) {
     animation: cellGlow 0.7s;
 }
 
-@keyframes cellGlow {
-    0% { box-shadow: 0 0 24px #fff, 0 0 8px #6cf; }
-    100% { box-shadow: 0 0 8px #6cf inset; }
+@keyframes cellGlow {           /*Cor de fundo de quando é marcado o X e O */
+    0% { box-shadow: 0 0 24px greenyellow, 0 0 8px #0ff; }
+    100% { box-shadow: 0 0 8px violet; }
 }
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -120,29 +128,29 @@ body {
 
 
 
-table {
+table {                   /* Distanciamento de botão Reiniciar do centro da tela(Movimentação)*/
     border-collapse: collapse;
     margin-bottom: 15px;
 }
 
-td {
+td {                    /*  edição do fundo da tabela onde é marcado o X e O*/
     width: 60px;
     height: 60px;
     border: 2px solid #333;
     text-align: center;
-    background: #fff;
+    background: white;
     cursor: pointer;
     transition: background 0.2s;
 }
 
 
 
-button {
+button {                    /* Botão de Reiniciar  */
     padding: 8px 20px;
     font-size: 1em;
     border: none;
     background: #333;
-    color: #fff;
+    color: white;
     border-radius: 4px;
     cursor: pointer;
     transition: background 0.2s;
